@@ -1,0 +1,105 @@
+/* Template 04 — Editorial Narrow Column (MG Plumbing & Maintenance) */
+:root{--blue:#0266a7;--blue2:#035187;--ink:#20262e;--muted:#5f6b78;--paper:#fffdfa;--line:#e8e4dd}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Segoe UI',Arial,Helvetica,sans-serif;color:var(--ink);background:var(--paper);line-height:1.7}
+.wrap{max-width:1120px;margin:0 auto;padding:0 26px}
+.col{max-width:680px;margin:0 auto;padding:0 26px}
+a{color:inherit}
+img{max-width:100%;display:block}
+.skip{position:absolute;left:-9999px}.skip:focus{left:8px;top:8px;background:var(--blue);color:#fff;padding:8px 12px;z-index:99}
+.ph{color:#8a4b00;font-style:italic}
+h1,h2,h3,.fname{font-family:Georgia,'Times New Roman',serif;line-height:1.22}
+.btn{display:inline-block;background:var(--blue);color:#fff;border-radius:6px;padding:13px 24px;font-weight:700;text-decoration:none;font-size:15px}
+.btn:hover{background:var(--blue2)}
+.btn.ghost{background:transparent;color:var(--blue);border:1.5px solid var(--blue)}
+.btn.ghost:hover{background:rgba(2,102,167,.06)}
+
+/* draft bar */
+.draftbar{background:var(--blue);color:#fff;text-align:center;font-size:12.5px;padding:6px 12px;font-weight:600}
+
+/* header */
+.head{position:sticky;top:0;z-index:50;background:rgba(255,253,250,.97);border-bottom:1px solid var(--line);transition:box-shadow .2s}
+.head.scrolled{box-shadow:0 4px 16px rgba(2,102,167,.08)}
+.head-in{display:flex;align-items:center;gap:20px;height:72px}
+.brand{margin-right:auto}
+.nav{display:flex;gap:22px;font-size:14.5px;font-weight:600}
+.nav a{text-decoration:none;color:var(--ink)}.nav a:hover{color:var(--blue)}
+.head .call{padding:10px 16px;font-size:14px}
+
+/* hero — centred narrow column */
+.hero{padding:96px 0 72px;text-align:center}
+.eyebrow{font-size:13px;letter-spacing:2.5px;text-transform:uppercase;color:var(--blue);margin-bottom:20px;font-weight:700}
+h1{font-size:clamp(34px,5.4vw,54px);color:var(--ink);margin-bottom:20px}
+.lede{font-size:17.5px;color:var(--muted);margin-bottom:28px}
+.hero-actions{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+
+/* wide photos break full width */
+.wide img{width:100%;height:auto;display:block}
+.wide.two{display:grid;grid-template-columns:1fr 1fr}
+.wide.two img{height:100%;object-fit:cover}
+
+/* services as numbered list */
+section{padding:72px 0}
+h2{font-size:32px;color:var(--ink);margin-bottom:26px}
+.services h2,.about h2,.reviews h2,.faq h2{text-align:center}
+.list{list-style:none;counter-reset:li}
+.list li{counter-increment:li;border-bottom:1px solid var(--line);padding:24px 0 24px 60px;position:relative}
+.list li::before{content:counter(li,decimal-leading-zero);position:absolute;left:0;top:26px;font-family:Georgia,serif;font-size:22px;color:var(--blue);font-weight:700}
+.list h3{font-size:20px;margin-bottom:6px}
+.list p{font-size:15px;color:var(--muted)}
+
+/* about */
+.about p{font-size:16.5px;color:var(--muted);margin-bottom:18px;text-align:center}
+
+/* reviews */
+.reviews .sub{margin-bottom:28px;text-align:center;color:var(--muted)}
+.reviews .rev{background:#fff;border:1px solid var(--line);border-radius:8px;padding:28px 32px}
+.reviews blockquote{font-family:Georgia,serif;font-size:20px;color:var(--ink);margin-bottom:12px}
+.rev-meta{font-size:13.5px;color:var(--muted)}
+
+/* FAQ */
+.faq{background:#f4f2ee}
+.qa{background:#fff;border:1px solid var(--line);border-radius:8px;margin-bottom:12px;overflow:hidden}
+.qa summary{cursor:pointer;padding:17px 20px;font-weight:700;color:var(--ink);font-size:16px;list-style:none;position:relative;padding-right:44px}
+.qa summary::-webkit-details-marker{display:none}
+.qa summary::after{content:"+";position:absolute;right:18px;top:50%;transform:translateY(-50%);font-size:22px;color:var(--blue);font-family:Georgia,serif}
+.qa[open] summary::after{content:"−"}
+.qa p{padding:0 20px 18px;color:var(--muted);font-size:14.5px}
+
+/* footer */
+.foot{background:var(--ink);color:#cfd6dd}
+.foot-in{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:44px 26px}
+.fname{font-size:20px;color:#fff;margin-bottom:4px}
+.foot-in p{font-size:14px}
+.foot-in a{color:#fff}
+.foot .btn{background:var(--blue)}
+.foot-bottom{max-width:680px;margin:0 auto;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;border-top:1px solid rgba(255,255,255,.16);padding:16px 26px;font-size:12.5px;color:#9aa5b0}
+.foot-bottom a{color:#fff;text-decoration:none}
+
+@media (max-width:760px){
+  .hero{padding:64px 0 48px}
+  h1{font-size:clamp(30px,9vw,40px)}
+  .wide.two{grid-template-columns:1fr}
+  .nav{display:none}
+  .list li{padding-left:44px}
+  .foot-in{flex-direction:column;align-items:flex-start}
+}
+
+/* Quote form — site-standard v1 */
+.quote{--accent:#0266a7;padding:66px 0}
+.quote-in{max-width:680px}
+.q-lede{color:var(--muted);margin:-12px 0 24px;font-size:16px}
+.qform{background:#fff;border:1px solid var(--line);border-radius:16px;padding:26px;box-shadow:0 12px 30px rgba(0,0,0,.06)}
+.q-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.qf{display:flex;flex-direction:column;gap:6px;margin-bottom:14px}
+.qf span{font-size:13.5px;font-weight:700;color:var(--ink)}
+.qf input,.qf textarea{font:inherit;font-size:15px;color:var(--ink);background:#fff;border:1.5px solid var(--line);border-radius:8px;padding:11px 12px;width:100%}
+.qf input:focus,.qf textarea:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 3px rgba(0,0,0,.05)}
+.qf textarea{resize:vertical;min-height:110px}
+.q-status{font-size:14px;margin-top:12px;min-height:18px}
+.q-status.sending{color:var(--muted)}
+.q-status.success{color:#15803d}
+.q-status.error{color:#b91c1c}
+.botcheck{position:absolute;left:-9999px;top:0;width:1px;height:1px;overflow:hidden}
+@media (max-width:820px){.q-grid{grid-template-columns:1fr}}

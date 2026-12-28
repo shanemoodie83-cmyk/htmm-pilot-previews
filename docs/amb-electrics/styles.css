@@ -1,0 +1,112 @@
+/* Template 02 — Full-Bleed Photo Hero (AMB Electrics) */
+:root{--dark:#0c1118;--dark2:#16202c;--slate:#8fa1b5;--blue:#38bdf8;--ink:#1a212b;--muted:#5b6573;--paper:#f7f9fb;--line:#e3e8ee}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:var(--paper);line-height:1.6;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1120px;margin:0 auto;padding:0 26px}
+a{color:inherit}
+img{max-width:100%;display:block}
+.skip{position:absolute;left:-9999px}.skip:focus{left:8px;top:8px;background:var(--dark);color:#fff;padding:8px 12px;z-index:99}
+.ph{color:#8a4b00;font-style:italic}
+.btn{display:inline-block;background:var(--blue);color:#06121c;border-radius:8px;padding:13px 24px;font-weight:700;text-decoration:none;font-size:15px}
+.btn:hover{background:#7dd3fc}
+.btn.ghost{background:transparent;color:#fff;border:2px solid rgba(255,255,255,.55)}
+.btn.ghost:hover{border-color:#fff}
+
+/* draft bar */
+.draftbar{background:var(--blue);color:#06121c;text-align:center;font-size:12.5px;padding:6px 12px;font-weight:600}
+
+/* header */
+.head{position:sticky;top:0;z-index:50;background:rgba(12,17,24,.94);backdrop-filter:blur(6px);border-bottom:1px solid rgba(255,255,255,.08);transition:box-shadow .2s}
+.head.scrolled{box-shadow:0 6px 22px rgba(0,0,0,.35)}
+.head-in{display:flex;align-items:center;gap:20px;height:64px}
+.brand{margin-right:auto}
+.nav{display:flex;gap:22px;font-size:14.5px;font-weight:600}
+.nav a{text-decoration:none;color:#d7dfe9}.nav a:hover{color:var(--blue)}
+.head .call{padding:10px 16px;font-size:14px}
+
+/* hero — full-bleed */
+.hero{position:relative;min-height:560px;display:flex;flex-direction:column;justify-content:flex-end;background:linear-gradient(180deg,rgba(12,17,24,.15),rgba(12,17,24,.88)),url(assets/hero-sample.svg) center/cover no-repeat;padding:120px 0 0;color:#fff}
+.hero-overlay{position:absolute;inset:0;background:linear-gradient(180deg,rgba(12,17,24,.15) 0%,rgba(12,17,24,.45) 55%,rgba(12,17,24,.9) 100%)}
+.hero-content{position:relative;max-width:1120px;margin:0 auto;padding:0 26px 70px;width:100%}
+.kicker{font-size:13px;letter-spacing:2.5px;text-transform:uppercase;color:var(--blue);margin-bottom:16px;font-weight:700}
+h1{font-size:clamp(38px,6vw,66px);line-height:1.03;letter-spacing:-.5px;margin-bottom:18px}
+h1 span{color:var(--blue)}
+.lede{font-size:17.5px;color:#dce4ee;max-width:640px;margin-bottom:26px}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap}
+.hero-foot{position:relative;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;padding:20px 26px;border-top:1px solid rgba(255,255,255,.14);background:rgba(6,10,15,.55)}
+.hero-name{font-weight:800;font-size:17px;color:#fff}
+.hero-phone a{color:var(--blue);font-weight:800;text-decoration:none;font-size:17px}
+.hero-phone a:hover{color:#7dd3fc}
+
+/* sections */
+section{padding:74px 0}
+h2{font-size:32px;color:var(--ink);margin-bottom:10px}
+.sub{color:var(--muted);margin-bottom:34px;font-size:16px}
+.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.tiles article{background:#fff;border:1px solid var(--line);border-radius:12px;padding:24px;position:relative}
+.tiles .n{font-size:13px;font-weight:800;color:var(--blue);letter-spacing:1px}
+.tiles h3{font-size:18px;margin:8px 0 6px}
+.tiles p{font-size:14.5px;color:var(--muted)}
+
+/* how */
+.how{background:var(--dark);color:#d7dfe9}
+.how h2{color:#fff}
+.steps{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:20px;counter-reset:step}
+.steps li{background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.09);border-radius:12px;padding:24px}
+.steps strong{display:block;font-size:28px;color:var(--blue);margin-bottom:10px}
+.steps p{font-size:14.5px;color:#c3cdd9}
+
+/* about */
+.about-in{display:grid;grid-template-columns:1.3fr .7fr;gap:36px;align-items:start}
+.about p{color:var(--muted);margin-bottom:12px}
+.help-note{background:#fff;border:1px dashed var(--line);border-radius:12px;padding:22px}
+.help-note h3{font-size:16px;color:var(--ink);margin-bottom:8px}
+.help-note p{font-size:14px;color:var(--muted);margin:0}
+
+/* FAQ */
+.faq{background:#eef2f6}
+.qa{background:#fff;border:1px solid var(--line);border-radius:10px;margin-bottom:12px;overflow:hidden}
+.qa summary{cursor:pointer;padding:17px 20px;font-weight:700;color:var(--ink);font-size:15.5px;list-style:none;position:relative;padding-right:44px}
+.qa summary::-webkit-details-marker{display:none}
+.qa summary::after{content:"+";position:absolute;right:18px;top:50%;transform:translateY(-50%);font-size:22px;color:var(--blue)}
+.qa[open] summary::after{content:"−"}
+.qa p{padding:0 20px 18px;color:var(--muted);font-size:14.5px}
+
+/* footer */
+.foot{background:var(--dark);color:#d7dfe9}
+.foot-in{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:40px 26px}
+.fname{font-size:19px;color:#fff;margin-bottom:4px}
+.foot-in p{font-size:14px}
+.foot-in a{color:#fff}
+.foot .btn{background:var(--blue);color:#06121c}
+.foot-bottom{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;border-top:1px solid rgba(255,255,255,.12);padding:16px 26px;font-size:12.5px;color:#8fa1b5}
+.foot-bottom a{color:#fff;text-decoration:none}
+
+@media (max-width:760px){
+  .hero{min-height:520px}
+  h1{font-size:clamp(34px,10vw,46px)}
+  .tiles{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr}
+  .about-in{grid-template-columns:1fr}
+  .nav{display:none}
+  .foot-in{flex-direction:column;align-items:flex-start}
+}
+
+/* Quote form — site-standard v1 */
+.quote{--accent:#38bdf8;padding:66px 0}
+.quote-in{max-width:680px}
+.q-lede{color:var(--muted);margin:-12px 0 24px;font-size:16px}
+.qform{background:#fff;border:1px solid var(--line);border-radius:16px;padding:26px;box-shadow:0 12px 30px rgba(0,0,0,.06)}
+.q-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.qf{display:flex;flex-direction:column;gap:6px;margin-bottom:14px}
+.qf span{font-size:13.5px;font-weight:700;color:var(--ink)}
+.qf input,.qf textarea{font:inherit;font-size:15px;color:var(--ink);background:#fff;border:1.5px solid var(--line);border-radius:8px;padding:11px 12px;width:100%}
+.qf input:focus,.qf textarea:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 3px rgba(0,0,0,.05)}
+.qf textarea{resize:vertical;min-height:110px}
+.q-status{font-size:14px;margin-top:12px;min-height:18px}
+.q-status.sending{color:var(--muted)}
+.q-status.success{color:#15803d}
+.q-status.error{color:#b91c1c}
+.botcheck{position:absolute;left:-9999px;top:0;width:1px;height:1px;overflow:hidden}
+@media (max-width:820px){.q-grid{grid-template-columns:1fr}}
