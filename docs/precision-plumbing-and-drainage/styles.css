@@ -76,6 +76,9 @@ figcaption b{font-size:.62rem;letter-spacing:.1em;color:var(--plum);margin-right
 .quote .button:disabled{cursor:default}
 .botcheck{position:absolute;left:-9999px;opacity:0}
 .form-note{font-size:.8rem}
+.form-note.sending{color:var(--muted)}
+.form-note.success{color:#33602a}
+.form-note.error{color:#8f241f}
 .footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.45rem 1.2rem;padding:1.5rem 0 2rem;font-size:.83rem}
 @media(min-width:640px){
   .wrap{width:min(100% - 64px,1240px)}

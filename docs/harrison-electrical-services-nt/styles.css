@@ -154,7 +154,7 @@ h2 { font-family: var(--serif); font-size: clamp(28px, 4.5vw, 44px); line-height
 .steps p { margin: 0; color: #d8c9b2; font-size: 14px; }
 
 /* Gallery */
-.gallery-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+.gallery-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
 .gallery-grid figure { margin: 0; }
 .gallery-grid img { width: 100%; aspect-ratio: 16/10; object-fit: cover; border-radius: 8px; }
 .gallery-grid figcaption { font-size: 13px; color: #7a6a55; padding: 6px 2px 0; }
