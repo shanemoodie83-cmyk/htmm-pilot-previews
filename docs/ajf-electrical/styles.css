@@ -3,7 +3,7 @@
 
 :root {
   --amber: #F5A623;
-  --amber-dark: #d98a0b;
+  --amber-dark: #8A5600;
   --blue: #2E86DE;
   --blue-dark: #1f6cbe;
   --ink: #1c1c1c;
@@ -61,6 +61,7 @@ a:hover { color: var(--blue); }
 .half-cta { align-self: flex-start; background: #fff; color: var(--ink); text-decoration: none; font-weight: 800; padding: 11px 20px; border-radius: 4px; font-size: 15px; }
 .half-cta:hover { color: var(--ink); background: #eef2f6; }
 .half-el .half-in { color: var(--ink); }
+.half-el .half-tag { align-self: flex-start; background: var(--amber); color: var(--ink); opacity: 1; padding: 5px 10px; border-radius: 3px; }
 .half-el .half-h { color: var(--ink); }
 .half-ac .half-in { color: #fff; }
 .half-ac .half-h { color: #fff; }

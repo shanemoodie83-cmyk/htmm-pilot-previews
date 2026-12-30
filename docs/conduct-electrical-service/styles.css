@@ -66,8 +66,8 @@ h3 { font-family:var(--mono); font-size:17px; margin:0 0 6px; font-weight:700; }
 .area, .hours { padding:24px 0 40px; } .hours { background:#fff; border-top:1px solid var(--line); }
 /* faq */
 .faq { padding:56px 0; background:#fff; border-top:1px solid var(--line); }
-.qa[open] summary, details.qa summary { cursor:pointer; font-weight:700; font-family:var(--mono); padding:14px 0; border-bottom:1px solid var(--line); list-style:none; }
-details.qa { border-bottom:1px solid var(--line); } details.qa summary::after { content:"+"; float:right; color:var(--blue); font-weight:700; }
+.qa[open] summary, details.qa summary { cursor:pointer; font-weight:700; font-family:var(--mono); padding:14px 0; border-bottom:1px solid var(--line); list-style:none; display:flex; justify-content:space-between; align-items:flex-start; gap:12px; }
+details.qa { border-bottom:1px solid var(--line); } details.qa summary::after { content:"+"; flex:0 0 auto; color:var(--blue); font-weight:700; }
 details.qa[open] summary::after { content:"−"; } details.qa p { margin:12px 0 16px; color:#3a4a60; }
 /* form */
 .quote { padding:56px 0; background:var(--blue); color:#fff; } .quote .label { color:var(--hi); }
