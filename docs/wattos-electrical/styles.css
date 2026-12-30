@@ -76,7 +76,7 @@ a:hover { color: #000; }
 .proof-in div { border-right: 1px solid var(--line); }
 .proof-in div:last-child { border-right: 0; }
 .proof-in strong { display: block; font-size: 28px; font-weight: 900; color: var(--navy); }
-.proof-in strong span { color: #d4a300; }
+.proof-in strong span { color: #8A6800; }
 .proof-in span { font-size: 12px; letter-spacing: .05em; text-transform: uppercase; color: var(--muted); font-weight: 700; }
 
 section { padding: 52px 0; }
@@ -140,7 +140,7 @@ h2 { font-size: clamp(28px, 4.6vw, 44px); font-weight: 900; line-height: 1.03; m
 .faq { background: #fff; }
 .qa { border: 2px solid var(--line); border-radius: 14px; margin-bottom: 10px; }
 .qa summary { cursor: pointer; font-weight: 900; padding: 16px 18px; list-style: none; display: flex; justify-content: space-between; align-items: center; color: var(--navy); }
-.qa summary::after { content: "+"; font-size: 24px; color: #d4a300; }
+.qa summary::after { content: "+"; font-size: 24px; color: #8A6800; }
 .qa[open] summary::after { content: "−"; }
 .qa p { margin: 0; padding: 0 18px 16px; color: var(--muted); }
 

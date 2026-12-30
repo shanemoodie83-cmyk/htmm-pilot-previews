@@ -4,6 +4,7 @@
   --navy-2:#123a63;
   --orange:#f97316;
   --orange-deep:#c25308;
+  --orange-ink:#b4470a;
   --cream:#f4f7fa;
   --ink:#12212e;
   --muted:#51606c;
@@ -19,7 +20,7 @@ a{color:var(--navy)}
 .wrap{max-width:1200px;margin:0 auto;padding:0 24px}
 .skip{position:absolute;left:-9999px;top:0;background:var(--navy);color:#fff;padding:10px 16px;z-index:99}
 .skip:focus{left:0}
-.draftbar{background:var(--orange);color:#fff;font-size:12.5px;text-align:center;padding:7px 16px;font-weight:600;letter-spacing:.3px}
+.draftbar{background:var(--orange-ink);color:#fff;font-size:12.5px;text-align:center;padding:7px 16px;font-weight:600;letter-spacing:.3px}
 .draftbar strong{text-transform:uppercase}
 
 /* header */
@@ -31,7 +32,7 @@ a{color:var(--navy)}
 .nav{display:flex;gap:22px;margin-left:auto}
 .nav a{color:#dce7f1;text-decoration:none;font-size:14.5px;font-weight:600}
 .nav a:hover{color:#fff}
-.call{background:var(--orange);color:#fff;text-decoration:none;font-weight:800;padding:11px 18px;border-radius:999px;font-size:15px;white-space:nowrap;transition:background .2s}
+.call{background:var(--orange-ink);color:#fff;text-decoration:none;font-weight:800;padding:11px 18px;border-radius:999px;font-size:15px;white-space:nowrap;transition:background .2s}
 .call:hover{background:var(--orange-deep)}
 
 /* hero bento */
@@ -43,13 +44,13 @@ a{color:var(--navy)}
 .b-copy h1{font-size:clamp(30px,4.4vw,52px);line-height:1.04;font-weight:800;letter-spacing:-.5px;margin-bottom:16px}
 .b-copy .lede{color:#cfe0ee;font-size:16.5px;max-width:44ch;margin-bottom:22px}
 .hero-actions{display:flex;gap:12px;flex-wrap:wrap}
-.btn{display:inline-block;background:var(--orange);color:#fff;text-decoration:none;font-weight:800;padding:13px 22px;border-radius:12px;font-size:15.5px;border:0;cursor:pointer;transition:transform .12s,background .2s}
+.btn{display:inline-block;background:var(--orange-ink);color:#fff;text-decoration:none;font-weight:800;padding:13px 22px;border-radius:12px;font-size:15.5px;border:0;cursor:pointer;transition:transform .12s,background .2s}
 .btn:hover{background:var(--orange-deep);transform:translateY(-1px)}
 .btn.ghost{background:transparent;color:#fff;border:2px solid rgba(255,255,255,.45)}
 .btn.ghost:hover{background:rgba(255,255,255,.1);border-color:#fff}
 .b-logo{grid-column:span 3;background:#fff;display:flex;align-items:center;justify-content:center;padding:26px}
 .b-logo img{width:220px;height:auto}
-.b-accent{grid-column:span 3;background:var(--orange);color:#fff;display:flex;flex-direction:column;justify-content:center;padding:24px 26px}
+.b-accent{grid-column:span 3;background:var(--orange-ink);color:#fff;display:flex;flex-direction:column;justify-content:center;padding:24px 26px}
 .b-accent strong{font-size:34px;font-weight:800;line-height:1}
 .b-accent span{font-size:14px;color:#ffe7d4}
 .b-stat{grid-column:span 3;background:var(--navy-2);color:#fff;display:flex;flex-direction:column;justify-content:center;padding:24px 26px}
@@ -70,7 +71,7 @@ a{color:var(--navy)}
 
 /* sections */
 section{padding:60px 0}
-.label{font-size:12px;font-weight:800;letter-spacing:2px;text-transform:uppercase;color:var(--orange);margin-bottom:8px}
+.label{font-size:12px;font-weight:800;letter-spacing:2px;text-transform:uppercase;color:var(--orange-ink);margin-bottom:8px}
 h2{font-size:clamp(24px,3.2vw,36px);font-weight:800;letter-spacing:-.5px;margin-bottom:22px;color:var(--navy)}
 .hero h2,.hero .label{color:#fff}
 
@@ -119,7 +120,7 @@ h2{font-size:clamp(24px,3.2vw,36px);font-weight:800;letter-spacing:-.5px;margin-
 details.qa{border:1px solid var(--line);border-radius:14px;margin-bottom:12px;overflow:hidden}
 details.qa summary{cursor:pointer;padding:18px 20px;font-weight:700;font-size:16px;color:var(--navy);list-style:none;position:relative}
 details.qa summary::-webkit-details-marker{display:none}
-details.qa summary:after{content:"+";position:absolute;right:20px;top:50%;transform:translateY(-50%);font-size:22px;font-weight:800;color:var(--orange)}
+details.qa summary:after{content:"+";position:absolute;right:20px;top:50%;transform:translateY(-50%);font-size:22px;font-weight:800;color:var(--orange-ink)}
 details.qa[open] summary:after{content:"–"}
 details.qa p{padding:0 20px 18px;font-size:15px;color:var(--muted)}
 
@@ -148,7 +149,7 @@ details.qa p{padding:0 20px 18px;font-size:15px;color:var(--muted)}
 .foot{background:#081c33;color:#cfe0ee;padding:44px 0 0}
 .foot-in{display:grid;grid-template-columns:1.4fr 1fr auto;gap:28px;align-items:start}
 .foot-name{font-size:19px;font-weight:800;color:#fff;margin-bottom:6px}
-.foot a{color:#fff;text-decoration:none}
+.foot a:not(.btn){color:#fff;text-decoration:none}
 .foot a:hover{text-decoration:underline}
 .foot-cta .btn{white-space:nowrap}
 .foot-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:30px;padding:18px 24px;display:flex;justify-content:space-between;gap:12px;font-size:13px;color:#9fb2c4;flex-wrap:wrap}

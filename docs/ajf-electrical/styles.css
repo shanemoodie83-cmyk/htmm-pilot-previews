@@ -72,8 +72,8 @@ a:hover { color: var(--blue); }
 .proof-in div { border-right: 1px solid var(--line); }
 .proof-in div:last-child { border-right: 0; }
 .proof-in strong { display: block; font-size: 30px; font-weight: 800; letter-spacing: -.02em; color: var(--ink); }
-.proof-in strong span { color: var(--amber); }
-.proof-in div:nth-child(1) strong span { color: var(--amber); }
+.proof-in strong span { color: #8A5A00; }
+.proof-in div:nth-child(1) strong span { color: #8A5A00; }
 .proof-in span { font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: var(--grey); }
 
 section { padding: 52px 0; }
@@ -106,7 +106,7 @@ h2 { font-size: clamp(26px, 4vw, 40px); letter-spacing: -.02em; line-height: 1.0
 .process { background: var(--ink); color: #fff; }
 .process h2 { color: #fff; }
 .steps { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
-.stepnum { display: inline-flex; width: 38px; height: 38px; border-radius: 4px; background: var(--blue); color: #fff; align-items: center; justify-content: center; font-weight: 800; margin-bottom: 10px; }
+.stepnum { display: inline-flex; width: 38px; height: 38px; border-radius: 4px; background: var(--blue-dark); color: #fff; align-items: center; justify-content: center; font-weight: 800; margin-bottom: 10px; }
 .steps li:nth-child(2) .stepnum { background: var(--amber); color: #3a2803; }
 .steps h3 { margin: 0 0 6px; font-size: 18px; font-weight: 800; }
 .steps p { margin: 0; color: #b9c3cf; font-size: 14px; }

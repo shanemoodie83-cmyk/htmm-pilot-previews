@@ -72,8 +72,8 @@ h2{font-size:1.7rem;font-weight:700;margin-bottom:22px}
 .foot{background:#0f1f16;color:#cfc8b6}
 .foot-in{display:grid;grid-template-columns:1fr;gap:18px;padding:34px 20px}
 .foot-name{font-weight:700;font-size:1.1rem;color:#fff}
-.foot a{color:#e7c39a}
-.foot-cta .btn{background:var(--rust)}
+.foot a:not(.btn){color:#e7c39a}
+.foot-cta .btn{background:var(--rust);color:#fff}
 .foot-bottom{display:flex;flex-wrap:wrap;gap:8px 18px;justify-content:space-between;padding:14px 20px;border-top:1px solid rgba(255,255,255,.12);font-size:.8rem;font-family:-apple-system,BlinkMacSystemFont,sans-serif}
 .foot-bottom a{color:#e7c39a}
 @media(min-width:700px){

@@ -1,5 +1,5 @@
 *{box-sizing:border-box;margin:0;padding:0}
-:root{--ink:#10222B;--teal:#1B998B;--sand:#F3EEE2;--white:#fff}
+:root{--ink:#10222B;--teal:#0F766E;--sand:#F3EEE2;--white:#fff}
 body{font-family:'Avenir Next','Segoe UI',Arial,sans-serif;color:var(--ink);line-height:1.6;background:#fff}
 .skip{position:absolute;left:-9999px;top:0;background:#000;color:#fff;padding:8px 12px;z-index:99}
 .skip:focus{left:0}
@@ -68,8 +68,8 @@ h2{font-size:1.65rem;font-weight:800;margin-bottom:22px;text-transform:uppercase
 .foot{background:#10222B;color:#c2d1d8}
 .foot-in{display:grid;grid-template-columns:1fr;gap:18px;padding:34px 20px}
 .foot-name{font-weight:800;font-size:1.1rem;color:#fff}
-.foot a{color:#6fd8c8}
-.foot-cta .btn{background:var(--teal)}
+.foot a:not(.btn){color:#6fd8c8}
+.foot-cta .btn{background:var(--teal);color:#fff}
 .foot-bottom{display:flex;flex-wrap:wrap;gap:8px 18px;justify-content:space-between;padding:14px 20px;border-top:1px solid rgba(255,255,255,.12);font-size:.8rem}
 .foot-bottom a{color:#6fd8c8}
 @media(min-width:700px){

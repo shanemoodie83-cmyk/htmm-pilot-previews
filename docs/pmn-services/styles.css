@@ -59,7 +59,7 @@ h2{font-size:1.65rem;font-weight:800;margin-bottom:22px}
 .faq summary:hover{color:var(--olive)}
 .faq details p{padding:0 16px 14px;font-size:.94rem}
 .quote{background:var(--olive);color:#eef0e6}
-.quote .label{color:#cdd6b2}
+.quote .label{color:#dfe7cb}
 .quote h2{color:#fff}
 .qform{background:var(--paper);border-radius:10px;padding:20px;color:var(--off)}
 .q-grid{display:grid;grid-template-columns:1fr;gap:12px}
@@ -71,14 +71,14 @@ h2{font-size:1.65rem;font-weight:800;margin-bottom:22px}
 .q-status{margin-top:10px;font-size:.9rem}
 .q-status.success{color:#1a7f37}.q-status.error{color:#c00}.q-status.sending{color:#6a675b}
 .q-note{margin-top:12px;font-size:.92rem}
-.q-note a{color:#cdd6b2}
+.q-note a{color:#dfe7cb}
 .foot{background:#1d2119;color:#cfc9b8}
 .foot-in{display:grid;grid-template-columns:1fr;gap:18px;padding:34px 20px}
 .foot-name{font-weight:800;font-size:1.1rem;color:#fff}
-.foot a{color:#cdd6b2}
+.foot a:not(.btn){color:#dfe7cb}
 .foot-cta .btn{background:var(--olive)}
 .foot-bottom{display:flex;flex-wrap:wrap;gap:8px 18px;justify-content:space-between;padding:14px 20px;border-top:1px solid rgba(255,255,255,.12);font-size:.8rem}
-.foot-bottom a{color:#cdd6b2}
+.foot-bottom a{color:#dfe7cb}
 @media(min-width:700px){
   .nav{display:flex}
   h1{font-size:2.8rem}

@@ -70,8 +70,8 @@ h2{font-size:1.7rem;font-weight:900;margin-bottom:22px;letter-spacing:-.01em}
 .foot{background:#0E2A32;color:#cfe5ea}
 .foot-in{display:grid;grid-template-columns:1fr;gap:18px;padding:34px 20px}
 .foot-name{font-weight:800;font-size:1.1rem;color:#fff}
-.foot a{color:#7fd7e8}
-.foot-cta .btn{background:var(--aqua)}
+.foot a:not(.btn){color:#7fd7e8}
+.foot-cta .btn{background:var(--aqua);color:var(--ink)}
 .foot-bottom{display:flex;flex-wrap:wrap;gap:8px 18px;justify-content:space-between;padding:14px 20px;border-top:1px solid rgba(255,255,255,.12);font-size:.8rem}
 .foot-bottom a{color:#7fd7e8}
 @media(min-width:700px){
